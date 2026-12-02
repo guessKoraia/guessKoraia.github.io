@@ -159,7 +159,6 @@ input[type="text"]:focus-visible {
         <a class="nav-link text-sm font-medium hover:text-primary transition-colors cursor-pointer" data-page="reports">전문자료실</a>
         <a class="nav-link text-sm font-medium hover:text-primary transition-colors cursor-pointer" data-page="biz">사업공고</a>
         <a class="nav-link text-sm font-medium hover:text-primary transition-colors cursor-pointer" data-page="seminar">국회 AI 세미나</a>
-        <a class="nav-link text-sm font-medium hover:text-primary transition-colors cursor-pointer" data-page="blog">블로그</a>
     </div>
     <div class="flex items-center gap-3">
         <button id="darkToggle" class="text-text-secondary hover:text-primary transition-colors p-1" title="다크모드 전환">
@@ -178,7 +177,6 @@ input[type="text"]:focus-visible {
     <a class="nav-link-m block py-2 text-sm font-medium hover:text-primary transition-colors cursor-pointer" data-page="reports">전문자료실</a>
     <a class="nav-link-m block py-2 text-sm font-medium hover:text-primary transition-colors cursor-pointer" data-page="biz">사업공고</a>
     <a class="nav-link-m block py-2 text-sm font-medium hover:text-primary transition-colors cursor-pointer" data-page="seminar">국회 AI 세미나</a>
-    <a class="nav-link-m block py-2 text-sm font-medium hover:text-primary transition-colors cursor-pointer" data-page="blog">블로그</a>
     <a class="nav-link-m block py-2 text-sm font-medium hover:text-primary transition-colors cursor-pointer" data-page="newsletter">AI 뉴스레터</a>
 </div>
 </nav>
@@ -249,20 +247,6 @@ input[type="text"]:focus-visible {
                     <div id="promo-indicators" class="absolute bottom-3 right-4 flex gap-1.5 z-20"></div>
                 </a>
             </section>
-
-            <!-- Blog Posts (above latest reports) -->
-            <div class="bg-white dark:bg-surface-dark border border-gray-200 dark:border-gray-800 rounded-2xl overflow-hidden shadow-sm">
-                <div class="flex items-center justify-between px-5 py-4 border-b border-gray-100 dark:border-gray-800">
-                    <h3 class="text-base font-display font-bold flex items-center gap-2">
-                        <span class="material-symbols-outlined text-amber-500 text-[20px]">edit_note</span>
-                        탐방기 & 행사 블로그
-                    </h3>
-                    <a class="text-sm font-medium text-primary hover:text-primary-dark cursor-pointer" data-page="blog">View All</a>
-                </div>
-                <div id="home-blog-list" class="grid grid-cols-1 sm:grid-cols-2 gap-0 divide-y sm:divide-y-0 divide-gray-100 dark:divide-gray-800">
-                    <div class="col-span-full flex items-center justify-center py-10"><div class="spinner-ring"></div></div>
-                </div>
-            </div>
 
             <!-- Reports + Deadline Row -->
             <div class="flex flex-col gap-4">
@@ -343,20 +327,6 @@ input[type="text"]:focus-visible {
                     </div>
                 </a>
             </div>
-            <!-- Sidebar Blog -->
-            <div class="bg-white dark:bg-surface-dark border border-gray-200 dark:border-gray-800 rounded-2xl p-5 shadow-sm relative overflow-hidden">
-                <div class="flex items-center justify-between mb-4">
-                    <h4 class="font-display font-bold text-base text-slate-900 dark:text-white flex items-center gap-2">
-                        <span class="material-symbols-outlined text-amber-500 text-[18px]">edit_note</span>
-                        탐방기 & 행사 블로그
-                    </h4>
-                    <a class="text-xs text-primary font-semibold hover:underline cursor-pointer" data-page="blog">더보기</a>
-                </div>
-                <div id="home-sidebar-blog" class="flex flex-col gap-3">
-                    <div class="flex items-center justify-center py-4"><div class="spinner-ring"></div></div>
-                </div>
-            </div>
-
             <!-- Upcoming Seminars -->
             <div class="bg-white dark:bg-surface-dark border border-gray-200 dark:border-gray-800 rounded-2xl p-5 shadow-sm">
                 <div class="flex items-center justify-between mb-4">
@@ -593,31 +563,6 @@ input[type="text"]:focus-visible {
     <div id="seminar-pagination" class="flex items-center justify-center gap-1.5 mt-6 flex-wrap"></div>
 </div>
 
-<!-- ========== BLOG PAGE ========== -->
-<div id="page-blog" class="page-section">
-    <div class="mb-6">
-        <h2 class="text-2xl font-display font-bold mb-2 flex items-center gap-2">
-            <span class="material-symbols-outlined text-primary">edit_note</span>
-            탐방기 & 행사 블로그
-        </h2>
-        <p class="text-text-secondary text-sm">회원사 탐방, 세미나, 행사 현장 기록을 만나보세요.</p>
-    </div>
-
-    <div class="flex flex-wrap items-center gap-3 mb-5">
-        <div class="flex gap-1.5" id="blog-type-filter">
-            <button class="blog-tab text-xs font-semibold px-4 py-1.5 rounded-full bg-primary text-white" data-type="all">전체</button>
-            <button class="blog-tab text-xs font-semibold px-4 py-1.5 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-gray-200 transition-colors" data-type="event">행사</button>
-            <button class="blog-tab text-xs font-semibold px-4 py-1.5 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-gray-200 transition-colors" data-type="visit">탐방</button>
-        </div>
-        <span id="blog-count" class="text-xs text-text-secondary"></span>
-    </div>
-
-    <div id="blog-loading" class="flex items-center justify-center py-16"><div class="spinner-ring"></div></div>
-    <div id="blog-error" class="hidden text-center py-12 text-red-500"></div>
-    <div id="blog-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
-    <div id="blog-pagination" class="flex items-center justify-center gap-1.5 mt-6 flex-wrap"></div>
-</div>
-
 <!-- ========== NEWSLETTER PAGE ========== -->
 <div id="page-newsletter" class="page-section">
     <div class="mb-6">
@@ -654,7 +599,6 @@ input[type="text"]:focus-visible {
             <li><a class="hover:text-primary cursor-pointer" data-page="news">AI 뉴스</a></li>
             <li><a class="hover:text-primary cursor-pointer" data-page="biz">사업공고</a></li>
             <li><a class="hover:text-primary cursor-pointer" data-page="seminar">국회 AI 세미나</a></li>
-            <li><a class="hover:text-primary cursor-pointer" data-page="blog">블로그</a></li>
             <li><a class="hover:text-primary cursor-pointer" data-page="newsletter">AI 뉴스레터</a></li>
         </ul>
     </div>
@@ -806,9 +750,10 @@ function renderPagination(containerId, currentPage, totalPages, goFn) {
 
 // ==================== ROUTING ====================
 let currentPageName = 'home';
-const pageLoaded = { home: false, news: false, reports: false, biz: false, seminar: false, blog: false, newsletter: false };
+const pageLoaded = { home: false, news: false, reports: false, biz: false, seminar: false, newsletter: false };
 
 function navigateTo(page) {
+    if (!document.getElementById('page-' + page)) page = 'home';
     currentPageName = page;
     document.querySelectorAll('.page-section').forEach(el => el.classList.remove('active'));
     const target = document.getElementById('page-' + page);
@@ -831,7 +776,6 @@ function navigateTo(page) {
         else if (page === 'reports') loadReportsPage();
         else if (page === 'biz') loadBizPage(1);
         else if (page === 'seminar') loadSeminarPage(1);
-        else if (page === 'blog') loadBlogPage(1);
         else if (page === 'newsletter') {}
     }
 }
@@ -1220,61 +1164,6 @@ async function loadHomePage() {
             }).join('');
         } else {
             document.getElementById('home-deadline-list').innerHTML = '<p class="text-sm text-text-secondary text-center py-6">AI 관련 마감 임박 공고가 없습니다.</p>';
-        }
-
-        // Load latest blog posts
-        try {
-            const { data: blogPosts } = await sb.from('posts').select('id, post_no, title, author_name, date, type, thumbnail_url, editor_html, created_at').eq('approval_stage', 5).order('date', { ascending: false }).range(0, 5);
-            if (blogPosts && blogPosts.length > 0) {
-                document.getElementById('home-blog-list').innerHTML = blogPosts.map(p => {
-                    const rawExcerpt = (p.editor_html || '').replace(/<[^>]+>/g, '');
-                    const tmp = document.createElement('textarea'); tmp.innerHTML = rawExcerpt;
-                    const excerpt = (tmp.value || '').replace(/\s+/g, ' ').trim();
-                    const typeLabel = p.type === 'event' ? '행사' : p.type === 'visit' ? '탐방' : (p.type || '');
-                    const typeCls = p.type === 'event' ? 'bg-blue-50 text-blue-600 dark:bg-blue-900/30 dark:text-blue-300' : 'bg-amber-50 text-amber-600 dark:bg-amber-900/30 dark:text-amber-300';
-                    const detailUrl = 'blog_post?id=' + (p.post_no || p.id);
-                    return `
-                    <a href="${detailUrl}" class="flex items-start gap-4 px-5 py-4 hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors group">
-                            <div class="shrink-0 w-24 h-24 rounded-lg overflow-hidden bg-gray-100 dark:bg-gray-800">
-                            ${p.thumbnail_url ? `<img src="${p.thumbnail_url}" alt="" class="w-full h-full object-cover" loading="lazy">` : '<div class="w-full h-full flex items-center justify-center text-2xl text-gray-300">📄</div>'}
-                        </div>
-                        <div class="flex-1 min-w-0">
-                            <div class="flex items-center gap-2 mb-1">
-                                <span class="inline-block text-[10px] font-bold px-2 py-0.5 rounded ${typeCls}">${typeLabel}</span>
-                                <span class="text-[11px] text-text-secondary">${p.date ? new Date(p.date).toLocaleDateString('ko-KR',{month:'short',day:'numeric'}) : ''}</span>
-                            </div>
-                            <h4 class="text-sm font-bold line-clamp-1 leading-snug group-hover:text-primary transition-colors">${escapeHtml(p.title || '제목 없음')}</h4>
-                            <p class="text-xs text-text-secondary mt-0.5">${escapeHtml(truncate(excerpt, 80))}</p>
-                        </div>
-                    </a>`;
-                }).join('');
-
-                const sideEl = document.getElementById('home-sidebar-blog');
-                if (sideEl) {
-                    sideEl.innerHTML = blogPosts.slice(0, 3).map(p => {
-                        const detailUrl = 'blog_post?id=' + (p.post_no || p.id);
-                        const dateStr = p.date ? new Date(p.date).toLocaleDateString('ko-KR',{month:'short',day:'numeric'}) : '';
-                        return `
-                        <a href="${detailUrl}" class="group flex items-start gap-3 hover:bg-gray-50 dark:hover:bg-gray-800/50 -mx-2 px-2 py-2 rounded transition-colors">
-                            <div class="shrink-0 w-10 h-10 rounded-lg bg-amber-50 dark:bg-amber-900/20 flex items-center justify-center text-amber-600 text-xs font-bold">
-                                BLOG
-                            </div>
-                            <div class="flex-1 min-w-0">
-                                <div class="text-sm font-medium line-clamp-2 group-hover:text-primary transition-colors">${escapeHtml(truncate(p.title || '제목 없음', 60))}</div>
-                                <div class="text-xs text-text-secondary mt-0.5">${dateStr}</div>
-                            </div>
-                        </a>`;
-                    }).join('');
-                }
-            } else {
-                document.getElementById('home-blog-list').innerHTML = '<p class="col-span-full text-sm text-text-secondary text-center py-6">등록된 블로그 글이 없습니다.</p>';
-                const sideEl = document.getElementById('home-sidebar-blog');
-                if (sideEl) sideEl.innerHTML = '<p class="text-sm text-text-secondary text-center py-4">등록된 글이 없습니다.</p>';
-            }
-        } catch {
-            document.getElementById('home-blog-list').innerHTML = '<p class="col-span-full text-sm text-text-secondary text-center py-6">블로그를 불러올 수 없습니다.</p>';
-            const sideEl = document.getElementById('home-sidebar-blog');
-            if (sideEl) sideEl.innerHTML = '<p class="text-sm text-text-secondary text-center py-4">블로그를 불러올 수 없습니다.</p>';
         }
 
     } catch (err) {
@@ -1739,89 +1628,6 @@ function seminarClear() {
     loadSeminarPage(1);
 }
 document.getElementById('seminar-search').addEventListener('keydown', e => { if(e.key==='Enter') seminarSearch(); });
-
-// ==================== BLOG PAGE ====================
-let blogState = { page: 1, perPage: 12, total: 0, type: 'all' };
-
-async function loadBlogPage(page) {
-    blogState.page = page;
-    const loadEl = document.getElementById('blog-loading');
-    const listEl = document.getElementById('blog-list');
-    loadEl.classList.remove('hidden'); loadEl.style.display = 'flex';
-    listEl.innerHTML = '';
-    document.getElementById('blog-pagination').innerHTML = '';
-    
-    try {
-        let countQ = sb.from('posts').select('*', { count: 'exact', head: true }).eq('approval_stage', 5);
-        let dataQ = sb.from('posts').select('id, post_no, title, author_name, date, place, type, thumbnail_url, editor_html, created_at').eq('approval_stage', 5);
-        
-        if (blogState.type !== 'all') {
-            countQ = countQ.eq('type', blogState.type);
-            dataQ = dataQ.eq('type', blogState.type);
-        }
-        
-        const { count } = await countQ;
-        blogState.total = count || 0;
-        const totalPages = Math.ceil(blogState.total / blogState.perPage);
-        const start = (page - 1) * blogState.perPage;
-        
-        const { data, error } = await dataQ.order('date', { ascending: false }).range(start, start + blogState.perPage - 1);
-        if (error) throw error;
-        
-        loadEl.style.display = 'none';
-        document.getElementById('blog-count').textContent = `총 ${blogState.total}건`;
-        
-        if (!data || data.length === 0) {
-            listEl.innerHTML = '<div class="col-span-full text-center py-16 text-text-secondary"><span class="material-symbols-outlined text-4xl mb-2 block">article</span>게시글이 없습니다.</div>';
-            return;
-        }
-        
-        listEl.innerHTML = data.map(p => {
-            const rawExcerpt = (p.editor_html || '').replace(/<[^>]+>/g, '');
-            const tmpEl = document.createElement('textarea'); tmpEl.innerHTML = rawExcerpt;
-            const excerpt = (tmpEl.value || '').replace(/\s+/g, ' ').trim();
-            const typeLabel = p.type === 'event' ? '행사' : p.type === 'visit' ? '탐방' : (p.type || '');
-            const typeCls = p.type === 'event' ? 'bg-blue-50 text-blue-600 dark:bg-blue-900/30 dark:text-blue-300' : 'bg-amber-50 text-amber-600 dark:bg-amber-900/30 dark:text-amber-300';
-            const detailUrl = 'blog_post?id=' + (p.post_no || p.id);
-            const dateStr = p.date ? new Date(p.date).toLocaleDateString('ko-KR', { year:'numeric', month:'short', day:'numeric' }) : '';
-            return `
-            <a href="${detailUrl}" class="bg-white dark:bg-surface-dark border border-gray-200 dark:border-gray-800 rounded-xl overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all group">
-                <div class="h-44 bg-gray-100 dark:bg-gray-800 overflow-hidden">
-                    ${p.thumbnail_url ? `<img src="${p.thumbnail_url}" alt="" class="w-full h-full object-cover" loading="lazy">` : '<div class="w-full h-full flex items-center justify-center text-5xl text-gray-300 dark:text-gray-600">📄</div>'}
-                </div>
-                <div class="p-4">
-                    <span class="inline-block text-[10px] font-bold px-2.5 py-0.5 rounded-full ${typeCls} mb-2">${typeLabel}</span>
-                    <h4 class="text-sm font-bold line-clamp-2 leading-snug mb-1.5 group-hover:text-primary transition-colors">${escapeHtml(p.title || '제목 없음')}</h4>
-                    <p class="text-xs text-text-secondary line-clamp-2 mb-3">${escapeHtml(truncate(excerpt, 100))}</p>
-                    <div class="flex items-center gap-3 text-[11px] text-text-secondary pt-3 border-t border-gray-100 dark:border-gray-800">
-                        <span class="flex items-center gap-1"><span class="material-symbols-outlined text-[13px]">person</span>${escapeHtml(p.author_name || '익명')}</span>
-                        <span class="flex items-center gap-1"><span class="material-symbols-outlined text-[13px]">calendar_today</span>${dateStr}</span>
-                        ${p.place ? `<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[13px]">location_on</span>${escapeHtml(p.place)}</span>` : ''}
-                    </div>
-                </div>
-            </a>`;
-        }).join('');
-        
-        renderPagination('blog-pagination', page, totalPages, 'blogGoTo');
-    } catch (err) {
-        loadEl.style.display = 'none';
-        document.getElementById('blog-error').classList.remove('hidden');
-        document.getElementById('blog-error').textContent = err.message;
-    }
-}
-
-function blogGoTo(p) { loadBlogPage(p); window.scrollTo({ top: 0, behavior: 'smooth' }); }
-
-// Blog tab clicks
-document.querySelectorAll('.blog-tab').forEach(tab => {
-    tab.addEventListener('click', () => {
-        document.querySelectorAll('.blog-tab').forEach(t => { t.classList.remove('bg-primary','text-white'); t.classList.add('bg-gray-100','dark:bg-gray-800','text-gray-600'); });
-        tab.classList.remove('bg-gray-100','dark:bg-gray-800','text-gray-600'); tab.classList.add('bg-primary','text-white');
-        blogState.type = tab.dataset.type;
-        blogState.page = 1;
-        loadBlogPage(1);
-    });
-});
 
 // ==================== LIGHTBOX ====================
 function openLightbox(src) {
