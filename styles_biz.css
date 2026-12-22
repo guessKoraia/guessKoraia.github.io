@@ -1793,7 +1793,7 @@ body::before {
             rgba(112, 39, 30, 0.9) 50%,
             rgba(97, 32, 25, 0.9) 100%
         ),
-        url('https://raw.githubusercontent.com/startups-koraia/startups/refs/heads/main/home_25_AIEXPO.png') center/cover no-repeat;
+        url('https://raw.githubusercontent.com/koraiadev/assets/refs/heads/main/service/report-koraia-org/home_25_AIEXPO.png') center/cover no-repeat;
     background-blend-mode: multiply;
     box-shadow: 
         0 8px 24px rgba(230, 126, 34, 0.25),
@@ -1807,7 +1807,7 @@ body::before {
             rgba(11, 76, 60, 0.95) 50%,
             rgba(11, 57, 43, 0.95) 100%
         ),
-        url('https://raw.githubusercontent.com/startups-koraia/startups/refs/heads/main/home_25_AIEXPO.png') center/cover no-repeat;
+        url('https://raw.githubusercontent.com/koraiadev/assets/refs/heads/main/service/report-koraia-org/home_25_AIEXPO.png') center/cover no-repeat;
     box-shadow: 
         0 12px 32px rgba(230, 126, 34, 0.35),
         inset 0 1px 0 rgba(255, 255, 255, 0.3);
