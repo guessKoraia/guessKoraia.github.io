@@ -825,7 +825,7 @@ async function loadHeroConfig() {
                 desc.style.display = cfg.description ? 'block' : 'none';
             }
             if (cta) cta.textContent = cfg.ctaText || '자세히 보기';
-            if (link) link.href = cfg.link || '#';
+            if (link) { link.href = cfg.link || '#'; link.style.display = cfg.ctaText ? '' : 'none'; }
             if (sub) {
                 sub.textContent = cfg.subText || '공지';
                 sub.style.display = cfg.subText ? 'inline' : 'none';
